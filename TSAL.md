@@ -1,0 +1,1 @@
+Informações relevantes para o circuito do TSAL
